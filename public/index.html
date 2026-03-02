@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>Grocey List - Wegmans Cherry Hill</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Grocey List</h1>
+      <p class="subtitle">Wegmans &middot; Cherry Hill, NJ</p>
+    </header>
+
+    <div id="user-setup" class="card">
+      <label for="user-name">Your name:</label>
+      <div class="input-row">
+        <input type="text" id="user-name" placeholder="e.g. Mom, Dad, Alex..." autocomplete="off">
+        <button id="save-name-btn" class="btn btn-primary">Save</button>
+      </div>
+    </div>
+
+    <div id="main-content" class="hidden">
+      <div class="add-item card">
+        <div class="input-row">
+          <input type="text" id="item-input" placeholder="Add an item..." autocomplete="off">
+          <button id="add-btn" class="btn btn-primary">Add</button>
+        </div>
+      </div>
+
+      <div id="list-actions" class="list-actions hidden">
+        <span id="item-count" class="item-count"></span>
+        <button id="clear-checked-btn" class="btn btn-small btn-outline">Clear checked</button>
+      </div>
+
+      <div id="shopping-list"></div>
+
+      <div id="empty-state" class="empty-state hidden">
+        <p>Your list is empty!</p>
+        <p class="hint">Add items above and they'll be sorted by store department.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
